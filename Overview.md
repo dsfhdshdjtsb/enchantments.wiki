@@ -1,3 +1,4 @@
+FULL WIKI IN PROGRESS
 # Combat Enchantments
 
 ## Enchantments
