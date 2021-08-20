@@ -1,1 +1,1 @@
-Wiki in progress, for now check out the README file
+Wiki in progress
