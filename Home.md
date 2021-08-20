@@ -1,1 +1,1 @@
-Welcome to the enchantments wiki!
+Wiki in progress, for now check out the README file
