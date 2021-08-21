@@ -1,0 +1,15 @@
+### Effect
+Deal bonus damage to enemies with more armor than you
+
+- Bonus damage = ((enemy armor - user armor) / 2) * (level * 0.5)
+
+**Type:** Sword enchantment
+
+**Max Level:** 3
+
+**Rarity:** Uncommon
+
+**Incompatible:** none
+
+### Notes
+Early game enchantment meant to give new players a way of fighting better-geared players. Might be over/under tuned.
