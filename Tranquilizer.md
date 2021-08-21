@@ -12,4 +12,4 @@ Hitting an enemy will put them to sleep after a short delay
 **Incompatible:** Frost
 
 ### Notes
-Sort of a meme enchantment
+Sort of a meme enchantment, very buggy since it can put any mob in the game to sleep
