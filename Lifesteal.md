@@ -13,4 +13,4 @@ Steal hp from nearby enemies
 **Incompatible:** Sharpness
 
 ### Notes
-Trades damage for in-fight sustain, weak in 1v1s and against enemies with Dueling but strong when there are enough targets around. At max level, the range is slightly larger than dueling 
+Trades damage for in-fight sustain, weak in 1v1s and against enemies with Dueling but strong when there are enough targets around. At max level, the range is slightly larger than dueling.
