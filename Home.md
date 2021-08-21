@@ -5,39 +5,39 @@ Brief overview of the enchantments and what they do
 
 **Sword enchantments**
 
-Inferno - AOE alternative to fire aspect; light all nearby enemies on fire 
+[Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
 
-Triumph - regain health and hunger for kills
+[Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)- regain health and hunger for kills
 
-Rampage - gain strength and speed, and temporarily apply weakness on hit for kills
+[Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage) - gain strength and speed, and temporarily apply weakness on hit for kills
 
-Lifesteal - damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
+[Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)- damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
 
-Dueling - counter to lifesteal and inferno: knocks all nearby enemies in a circle away
+[Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling) - counter to lifesteal and inferno: knocks all nearby enemies in a circle away
 
 
  
 
 **Armor Enchantments**
 
-Sorcery - randomly gain (positive) status effects upon taking damage
+[Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)- randomly gain (positive) status effects upon taking damage
 
  
 
 
 **Bow Enchantments**
 
-Hunter - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
+[Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
-Zap - Send out bolts of lightning that continually bounce to nearby enemies.
+[Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap) - Send out bolts of lightning that continually bounce to nearby enemies.
 
-Volley - Hit enemies to cause a volley of arrows to fall around the target
+[Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley) - Hit enemies to cause a volley of arrows to fall around the target
 
 
  
 
 **Crossbow Enchantments**
 
-Frost - apply freezing effect that damages and slows to enemies
+[Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
-Tranquilizer- after a brief delay, hit enemies are put to sleep
+[Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
