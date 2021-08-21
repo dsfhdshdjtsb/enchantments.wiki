@@ -10,4 +10,4 @@ Killing enemies grants strength and speed, and applies weakness on hit for a sho
 
 **Rarity:** Very Rare
 
-**Incompatible:** Sweeping edge, Inferno
+**Incompatible:** Triumph
