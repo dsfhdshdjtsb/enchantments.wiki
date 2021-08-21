@@ -1,4 +1,4 @@
-**Type:** Sword enchantment
+**Type:** Sword enchantment\n
 **Max Level:** 3
 **Rarity:** Very Rare
 **Incompatible:** Sweeping edge, Inferno
