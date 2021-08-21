@@ -1,5 +1,4 @@
-**Overview**
-Brief overview of the enchantments and what they do, more in-depth explanations on the Github
+Brief overview of the enchantments and what they do
 
  
 
