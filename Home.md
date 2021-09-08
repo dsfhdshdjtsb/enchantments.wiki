@@ -14,6 +14,7 @@ Brief overview of the enchantments and what they do
 [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)- damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
 
 [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling) - counter to lifesteal and inferno: knocks all nearby enemies in a circle away
+
 [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide) - Hit an enemy to explode, but die instantly upon use
 
 
