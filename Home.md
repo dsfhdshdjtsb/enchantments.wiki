@@ -22,7 +22,9 @@ Brief overview of the enchantments and what they do
 
 **Armor Enchantments**
 
-[Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)- randomly gain (positive) status effects upon taking damage
+[Sorcery(all)](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery) - randomly gain (positive) status effects upon taking damage
+
+[Shielding(all)](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding) - gain a shield after not taking damage for a while
 
  
 
