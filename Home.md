@@ -26,6 +26,7 @@ Brief overview of the enchantments and what they do
 
 [Shielding](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding) (all) - gain a shield after not taking damage for a while
 
+
  
 
 
