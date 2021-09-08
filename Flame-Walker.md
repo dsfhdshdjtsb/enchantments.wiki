@@ -1,7 +1,7 @@
 ### Effect
 After being hit, leave a trail of flame where you walk for a short duration
-- duration = 2.5 x level
-- also gain fire resistance for 2.5 x level seconds
+- duration = (2.5 x level)
+- also gain fire resistance for (2.5 x level) seconds
 
 **Type:** Boots enchantment
 
