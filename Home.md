@@ -26,6 +26,8 @@ Brief overview of the enchantments and what they do
 
 [Shielding](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding) (all) - gain a shield after not taking damage for a while
 
+[Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) (boots) - leave a behind a fire trail for a few seconds after taking damage
+
 
  
 
