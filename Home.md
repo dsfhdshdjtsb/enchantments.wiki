@@ -4,7 +4,7 @@ Brief overview of the enchantments and what they do
 
 
 **Sword enchantments** 
-Many damage, health, or utility based enchantments
+Many damage, health, or utility-based enchantments
 
 [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
 
@@ -35,7 +35,7 @@ Many damage, health, or utility based enchantments
 
 
 **Bow Enchantments**
-- 3 flame alternatives, one utility, one AOE damage, and one small AOE/single target damage.
+- 3 flame alternatives: one utility, one AOE damage, and one small AOE/single target damage.
 
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
