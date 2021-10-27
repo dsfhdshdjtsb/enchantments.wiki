@@ -30,6 +30,8 @@ Many damage, health, or utility-based enchantments
 
 [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) (boots) - leave a behind a fire trail for a few seconds after taking damage
 
+[Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision) (helmet) - see enemies that hit you
+
 [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) - gain buffs under darkness, burn in the light
  
 
