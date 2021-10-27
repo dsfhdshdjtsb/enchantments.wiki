@@ -28,7 +28,7 @@ Brief overview of the enchantments and what they do
 
 [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) (boots) - leave a behind a fire trail for a few seconds after taking damage
 
-
+[Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) - gain buffs under darkness, burn in the light
  
 
 
