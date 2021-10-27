@@ -3,7 +3,8 @@ Brief overview of the enchantments and what they do
  
 
 
-**Sword enchantments**
+**Sword enchantments** 
+Many damage, health, or utility based enchantments
 
 [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
 
@@ -21,6 +22,7 @@ Brief overview of the enchantments and what they do
  
 
 **Armor Enchantments**
+- 2 Protection alternatives as well as some others
 
 [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery) (all)- randomly gain (positive) status effects upon taking damage
 
@@ -33,6 +35,7 @@ Brief overview of the enchantments and what they do
 
 
 **Bow Enchantments**
+- 3 flame alternatives, one utility, one AOE damage, and one small AOE/single target damage.
 
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
@@ -44,6 +47,7 @@ Brief overview of the enchantments and what they do
  
 
 **Crossbow Enchantments**
+- 3 utility based enchantments
 
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
