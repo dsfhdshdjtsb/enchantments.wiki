@@ -54,3 +54,5 @@ Many damage, health, or utility-based enchantments
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
 [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
+
+[Anitheal]([Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) - prevent enemies from healing for a duration
