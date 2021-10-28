@@ -4,7 +4,7 @@ Brief overview of the enchantments and what they do
 
 
 **Sword enchantments** 
-Many damage, health, or utility-based enchantments
+- Many damage, health, or utility-based enchantments
 
 [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
 
