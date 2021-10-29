@@ -6,7 +6,7 @@ Hitting an enemy will cause the user to explode, killing them instantly.
 
 **Max Level:** 1 
 
-**Rarity:** Very Rare
+**Rarity:** Uncommon
 
 
 ### Notes
