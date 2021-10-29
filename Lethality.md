@@ -7,7 +7,7 @@ Deal bonus damage to enemies with more armor than you
 
 **Max Level:** 3
 
-**Rarity:** Uncommon
+**Rarity:** Common
 
 **Incompatible:** none
 
