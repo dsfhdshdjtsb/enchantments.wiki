@@ -57,6 +57,6 @@ Brief overview of the enchantments and what they do
 
 [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
 
-[Anitheal]([Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) - prevent enemies from healing for a duration
+[Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal) - prevent enemies from healing for a duration
 
 [Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression) - summon angry wolves around the target enemy
