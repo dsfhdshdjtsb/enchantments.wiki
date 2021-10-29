@@ -1,6 +1,6 @@
 ### Effect
 Prevent enemies from healing
-- duration: 3 seconds
+- duration: 4 seconds
 - enemies cannot heal from any source during this time(probably)
 
 **Type:** crossbow enchantment
