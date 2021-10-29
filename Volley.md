@@ -1,6 +1,6 @@
 ### Effect
 Hitting an enemy will cause arrows to fall from the sky around the target
-- arrows travel at roughly the same speed as a fully charged bow(I think, idk)
+- arrows speed increase with level but tbh, I have no clue how fast that is
 
 **Type:** Bow enchantment
 
