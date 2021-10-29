@@ -18,6 +18,8 @@ Brief overview of the enchantments and what they do
 
 [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide) - Hit an enemy to explode, but die instantly upon use
 
+[Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration) - buff nearby tamed pets
+
 
  
 
@@ -37,7 +39,7 @@ Brief overview of the enchantments and what they do
 
 
 **Bow Enchantments**
-- 3 flame alternatives: one utility, one AOE damage, and one small AOE/single target damage.
+- 4 flame alternatives
 
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
@@ -45,14 +47,16 @@ Brief overview of the enchantments and what they do
 
 [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley) - Hit enemies to cause a volley of arrows to fall around the target
 
-
+[Resilience](https://github.com/dsfhdshdjtsb/enchantments/wiki/Resilience) - hit enemies to grant protective buffs to nearby wolves
  
 
 **Crossbow Enchantments**
-- 3 utility based enchantments
+- mostly utility based enchantments
 
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
 [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
 
 [Anitheal]([Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) - prevent enemies from healing for a duration
+
+[Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression) - summon angry wolves around the target enemy
