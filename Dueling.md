@@ -5,7 +5,7 @@ Hitting an enemy will knock away all nearby enemies within 6 blocks.
 
 **Max Level:** 1
 
-**Rarity:** Very Rare
+**Rarity:** Rare
 
 **Incompatible:** Sweeping edge, Inferno
 
