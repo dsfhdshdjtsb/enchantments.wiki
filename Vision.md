@@ -6,7 +6,7 @@ After being hit, apply glowing effect to the attacker
 
 **Max Level:** 2
 
-**Rarity:** Very Rare
+**Rarity:** Rare
 
 ### Notes
 this took me about 2 minutes to code
