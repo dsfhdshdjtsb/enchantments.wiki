@@ -8,6 +8,8 @@ Summon two angry wolves around the target
 
 **Rarity:** Very rare
 
+Incompatible - Antiheal
+
 
 ### Notes
 just another summoner enchantment
