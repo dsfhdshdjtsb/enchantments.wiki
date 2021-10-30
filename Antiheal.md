@@ -9,7 +9,7 @@ Prevent enemies from healing
 
 **Rarity:** Uncommon
 
-Incompatible - aggression
+**Incompatible** - aggression
 
 
 ### Notes
