@@ -8,7 +8,7 @@ Hitting an enemy will cause arrows to fall from the sky around the target
 
 **Rarity:** Rare
 
-**Incompatible:** Hunter, Zap, Flame
+**Incompatible:** Zap, Flame
 
 ### Notes
 Good into both single and multiple targets, deals more damage to enemies without armor than Zap or flame, but much less to enemies with armor since Zap and flame are unaffected by armor(but arrows are)
