@@ -7,7 +7,5 @@ Hitting an enemy will knock away all nearby enemies within 6 blocks.
 
 **Rarity:** Rare
 
-**Incompatible:** Sweeping edge, Inferno
-
 ### Notes
 Greatly reduces the effectiveness of enemy Inferno and Lifesteal
