@@ -8,7 +8,7 @@ Ignite all enemies near the target enemy on fire
 
 **Rarity:** Uncommon
 
-**Incompatible:** Fire Aspect, Dueling
+**Incompatible:** Fire Aspect
 
 ### Notes
 AOE alternative to fire aspect, deals much less damage per target but can affect many targets.
