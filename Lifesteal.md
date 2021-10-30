@@ -10,7 +10,7 @@ Steal hp from nearby enemies
 
 **Rarity:** Uncommon
 
-**Incompatible:** Sharpness, bane of arthropods, smite, inspiration
+**Incompatible:** inspiration
 
 ### Notes
 Trades damage for in-fight sustain, weak in 1v1s and against enemies with Dueling but strong when there are enough targets around. At max level, the range is slightly larger than dueling.
