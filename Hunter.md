@@ -9,4 +9,4 @@ Hitting enemies will mark them, shooting marked enemies will grant speed and jum
 **Rarity:** Uncommon
 
 ### Notes
-Allows bow users to stay in bow range and out of melee range
+Allows bow users to stay in bow range and out of melee range. Works with Combo kinda but not really
