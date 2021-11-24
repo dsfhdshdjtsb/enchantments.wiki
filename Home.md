@@ -5,15 +5,15 @@ Brief overview of the enchantments and what they do
 
 ### Sword enchantments 
 
-[Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
+[Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno) - AOE alternative to fire aspect; light all nearby enemies on fire 
 
-[Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)- regain health and hunger for kills
+[Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph) - regain health and hunger for kills
 
 [Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage) - gain strength and speed, and temporarily apply weakness on hit for kills
 
-[Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)- damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
+[Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal) - damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
 
-[Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)- Hit enemies repeatedly to strike them with lightning
+[Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo) - Hit enemies repeatedly to strike them with lightning
 
 [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration) - buff nearby tamed pets
 
@@ -36,7 +36,7 @@ Brief overview of the enchantments and what they do
 
 [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision) (helmet) - see enemies that hit you
 
-[Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) (helmet)- gain buffs under darkness, burn in the light
+[Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) (helmet) - gain buffs under darkness, burn in the light
  
 
 
@@ -57,9 +57,9 @@ Brief overview of the enchantments and what they do
 
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
-[Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
+[Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer) - after a brief delay, hit enemies are put to sleep
 
-[Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook)- pull enemies towards you instead of knocking them back
+[Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook) - pull enemies towards you instead of knocking them back
 
 [Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal) - prevent enemies from healing for a duration
 
