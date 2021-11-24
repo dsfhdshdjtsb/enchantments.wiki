@@ -5,7 +5,7 @@ Hitting an enemy will make them cold, slowing them and damaging them for (level)
 
 **Max Level:** 2
 
-**Rarity:** Rare
+**Rarity:** Very Rare
 
 **Incompatible:** Tranquilizer
 
