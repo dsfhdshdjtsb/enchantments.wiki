@@ -6,7 +6,7 @@ Ignite all enemies near the target enemy on fire
 
 **Max Level:** 2
 
-**Rarity:** Uncommon
+**Rarity:** Rare
 
 **Incompatible:** Fire Aspect
 
