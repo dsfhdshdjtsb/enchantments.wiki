@@ -9,7 +9,7 @@ After not taking damage for 15 seconds, gain absorption
 
 **Rarity:** Uncommon
 
-**Incompatible:** Protections, Sorcery
+**Incompatible:** Sorcery
 
 ### Notes
 Better than protections/sorcery in short fights, but after the absorption wears out, this enchantment will do nothing.
