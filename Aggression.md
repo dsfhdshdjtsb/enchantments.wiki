@@ -6,7 +6,7 @@ Summon two angry wolves around the target
 
 **Max Level:** 1
 
-**Rarity:** Very Rare
+**Rarity:** Uncommon
 
 ### Notes
 Greatly reduces the effectiveness of enemy Inferno and Lifesteal
