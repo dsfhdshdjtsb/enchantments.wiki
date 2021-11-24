@@ -9,7 +9,7 @@ Deal bonus damage to enemies with more armor than you
 
 **Rarity:** Common
 
-**Incompatible:** none
+**Incompatible:** Perception
 
 ### Notes
 Early game enchantment meant to give new players a way of fighting better-geared players. Might be over/under tuned.
