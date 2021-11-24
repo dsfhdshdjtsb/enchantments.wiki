@@ -8,7 +8,7 @@ Taking damage will randomly grant status effects
 
 **Max Level:** 4
 
-**Rarity:** Rare
+**Rarity:** Uncommon
 
 **Incompatible:** Shielding
 
