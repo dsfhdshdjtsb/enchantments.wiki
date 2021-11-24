@@ -2,12 +2,12 @@ Prevent enemies from healing
 - duration: 4 seconds
 - enemies cannot heal from any source during this time(probably)
 
-**Type:** crossbow enchantment
+Type: crossbow enchantment
 
-**Max Level:** 1
+Max Level: 1
 
-**Rarity:** Uncommon
+Rarity: Uncommon
 
-**Incompatible** - aggression
+Incompatible - aggression
 
 Might be hard to use since the anti healing duration is so short, but we'll see. It will get more strong if other healing enchantments are added
