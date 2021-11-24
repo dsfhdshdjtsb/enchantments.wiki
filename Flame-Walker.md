@@ -9,7 +9,5 @@ After being hit, leave a trail of flame where you walk for a short duration
 
 **Rarity:** Very Rare
 
-**Incompatible:** Frost Walker
-
 ### Notes
 Makes it harder to be chased, but not impossible since people can just chase from a couple of blocks to the side.
