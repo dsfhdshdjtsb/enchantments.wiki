@@ -9,7 +9,5 @@ Prevent enemies from healing
 
 **Rarity**: Uncommon
 
-**Incompatible**
-
 ### Notes
 Might be hard to use since the anti healing duration is so short, but we'll see. It will get more strong if other healing enchantments are added
