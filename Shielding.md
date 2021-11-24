@@ -7,7 +7,7 @@ After not taking damage for 15 seconds, gain absorption
 
 **Max Level:** 4
 
-**Rarity:** Rare
+**Rarity:** Uncommon
 
 **Incompatible:** Sorcery
 
