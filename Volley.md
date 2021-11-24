@@ -4,7 +4,7 @@ Hitting an enemy will cause arrows to fall from the sky around the target
 
 **Type:** Bow enchantment
 
-**Max Level:** 1
+**Max Level:** 2
 
 **Rarity:** Rare
 
