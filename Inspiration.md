@@ -10,7 +10,7 @@ Grant buffs to nearby pets
 
 **Max Level:** 5
 
-**Rarity:** Very Rare
+**Rarity:** Rare
 
 ### Notes
 Hoping to create a viable summoner class that uses wolves as the main source of damage. Should be countered by dueling, inferno, and zap.
