@@ -7,6 +7,6 @@ Killing enemies grants health and hunger
 
 **Max Level:** 3
 
-**Rarity:** Very Rare
+**Rarity:** Rare
 
 **Incompatible:** Rampage
