@@ -11,4 +11,4 @@ Hit enemies repeatedly to strike them with lightning
 **Rarity:** Uncommon
 
 ### Notes
-Rewards players for hitting enemies consecutively
+Rewards players for hitting enemies consecutively. Works with hunter kinda but not really
