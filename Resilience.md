@@ -10,8 +10,6 @@ Grant protective buffs to nearby tamed animals
 
 **Rarity:** Rare
 
-**Incompatible:** Hunter
-
 
 ### Notes
 Wolves are countered by long range attacks, so this should keep them alive until they can get closer
