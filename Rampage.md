@@ -8,6 +8,6 @@ Killing enemies grants strength and speed, and applies weakness on hit for a sho
 
 **Max Level:** 3
 
-**Rarity:** Very Rare
+**Rarity:** Rare
 
 **Incompatible:** Triumph
