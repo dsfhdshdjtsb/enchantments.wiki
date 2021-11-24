@@ -4,7 +4,7 @@ Hitting an enemy will send out bolts of lightning that continually bounce to nea
 
 **Type:** Bow enchantment
 
-**Max Level:** 1
+**Max Level:** 2
 
 **Rarity:** Very Rare
 
