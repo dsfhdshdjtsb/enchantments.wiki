@@ -1,6 +1,7 @@
 ### Effect
-Hitting an enemy will cause the user to explode, killing them instantly.
+Hitting an enemy will cause the user to explode.
 - Explosion is half as strong as a TNT explosion
+- The user will die
 
 **Type:** Sword enchantment
 
