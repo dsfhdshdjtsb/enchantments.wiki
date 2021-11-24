@@ -1,6 +1,6 @@
 ### Effect
 Summon two angry wolves around the target
-- wolves will die after 5 seconds
+- wolves will die after 3 seconds
 - wolves spawn with 4 hp
 
 **Type:** crossbow enchantment
