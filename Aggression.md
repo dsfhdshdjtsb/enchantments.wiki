@@ -1,4 +1,3 @@
-### Effect
 Summon two angry wolves around the target
 - wolves will die after 5 seconds
 
@@ -10,6 +9,4 @@ Summon two angry wolves around the target
 
 **Incompatible** - Antiheal
 
-
-### Notes
 just another summoner enchantment
