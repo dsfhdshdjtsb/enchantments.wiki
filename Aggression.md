@@ -1,12 +1,12 @@
 Summon two angry wolves around the target
 - wolves will die after 5 seconds
 
-**Type:** crossbow enchantment
+Type: crossbow enchantment
 
-**Max Level:** 1
+Max Level: 1
 
-**Rarity:** Very rare
+Rarity: Very rare
 
-**Incompatible** - Antiheal
+Incompatible - Antiheal
 
 just another summoner enchantment
