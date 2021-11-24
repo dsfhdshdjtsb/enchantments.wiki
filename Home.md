@@ -4,7 +4,6 @@ Brief overview of the enchantments and what they do
 
 
 **Sword enchantments** 
-- Many damage, health, or utility-based enchantments
 
 [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)- AOE alternative to fire aspect; light all nearby enemies on fire 
 
@@ -14,17 +13,20 @@ Brief overview of the enchantments and what they do
 
 [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)- damage and gain life based on the number of enemies nearby, but is mutually exclusive with sharpness
 
+[Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)- Hit enemies repeatedly to strike them with lightning
+
+[Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration) - buff nearby tamed pets
+
 [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling) - counter to lifesteal and inferno: knocks all nearby enemies in a circle away
 
 [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide) - Hit an enemy to explode, but die instantly upon use
 
-[Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration) - buff nearby tamed pets
+[Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception) - Deal bonus damage based on experience level
 
 
  
 
 **Armor Enchantments**
-- 2 Protection alternatives as well as some others
 
 [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery) (all)- randomly gain (positive) status effects upon taking damage
 
@@ -39,7 +41,6 @@ Brief overview of the enchantments and what they do
 
 
 **Bow Enchantments**
-- 4 flame alternatives
 
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
@@ -51,11 +52,12 @@ Brief overview of the enchantments and what they do
  
 
 **Crossbow Enchantments**
-- mostly utility based enchantments
 
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
 [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)- after a brief delay, hit enemies are put to sleep
+
+[Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook)- pull enemies towards you instead of knocking them back
 
 [Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal) - prevent enemies from healing for a duration
 
