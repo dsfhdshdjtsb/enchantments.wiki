@@ -1,5 +1,4 @@
-Effect
-pull enemies slightly towards you(instead of knocking them back)
+Pull enemies slightly towards you(instead of knocking them back)
 - distance pulled back increases with level
 
 Max Level: 2
