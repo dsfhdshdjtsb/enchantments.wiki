@@ -8,9 +8,7 @@ Steal hp from nearby enemies
 
 **Max Level:** 5
 
-**Rarity:** Uncommon
-
-**Incompatible:** inspiration
+**Rarity:** Rare
 
 ### Notes
 Trades damage for in-fight sustain, weak in 1v1s and against enemies with Dueling but strong when there are enough targets around. At max level, the range is slightly larger than dueling.
