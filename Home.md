@@ -36,7 +36,7 @@ Brief overview of the enchantments and what they do
 
 [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision) (helmet) - see enemies that hit you
 
-[Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) - gain buffs under darkness, burn in the light
+[Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) (helmet)- gain buffs under darkness, burn in the light
  
 
 
