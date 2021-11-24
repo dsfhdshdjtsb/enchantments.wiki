@@ -8,9 +8,9 @@ Taking damage will randomly grant status effects
 
 **Max Level:** 4
 
-**Rarity:** Uncommon
+**Rarity:** Rare
 
-**Incompatible:** Protections
+**Incompatible:** Shielding
 
 ### Notes
-RNG alternative to protection, should be weaker in short fights, but stronger as the status effects start stacking up.
+Should be weaker in short fights compared to shielding, but stronger as the status effects start stacking up(give your RNG is good, ofc).
