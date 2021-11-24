@@ -10,5 +10,7 @@ Deal bonus damage based on experience level
 
 **Rarity:** Very Rare treasure
 
+**Incompatible:** Lethality
+
 ### Notes
 Provides (theoretically) infinite scaling to experienced players. Very powerful
