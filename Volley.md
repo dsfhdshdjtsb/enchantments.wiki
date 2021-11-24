@@ -8,7 +8,7 @@ Hitting an enemy will cause arrows to fall from the sky around the target
 
 **Rarity:** Rare
 
-**Incompatible:** Zap
+**Incompatible:** Uncommon
 
 ### Notes
 Better than Zap into single targets and tightly grouped un armored targets, but zap will deal more damage to spread out armored targets(because zap ignores armor while arrows don't)
