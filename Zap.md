@@ -8,7 +8,7 @@ Hitting an enemy will send out bolts of lightning that continually bounce to nea
 
 **Rarity:** Very Rare
 
-**Incompatible:** Volley, Flame
+**Incompatible:** Volley
 
 ### Notes
-AOE alternative to flame, deals no damage to single targets but can potentially hit infinitely many enemies.
+potentially larger AOE than volley, deals no damage to single targets but can potentially hit infinitely many enemies. Prolly better than volley in most pvp situations. Kinda painful to code so pls use it ty
