@@ -7,7 +7,7 @@ Hitting an enemy will put them to sleep after a short delay
 
 **Max Level:** 2
 
-**Rarity:** Rare
+**Rarity:** Very Rare
 
 **Incompatible:** Frost
 
