@@ -15,6 +15,8 @@ Brief overview of the enchantments and what they do
 
 [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo) - Hit enemies repeatedly to strike them with lightning
 
+[Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor) - Hit enemies to gain stacking attack speed
+
 [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration) - buff nearby tamed pets
 
 [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling) - counter to lifesteal and inferno: knocks all nearby enemies in a circle away
@@ -46,6 +48,8 @@ Brief overview of the enchantments and what they do
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
 [Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap) - Send out bolts of lightning that continually bounce to nearby enemies.
+
+[Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup) - Hit enemies to launch them upwards
 
 [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley) - Hit enemies to cause a volley of arrows to fall around the target
 
