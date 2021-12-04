@@ -10,4 +10,4 @@ Summon two angry wolves around the target
 **Rarity:** Uncommon
 
 ### Notes
-funny
+psychological warfare: force ur enemies to kill dogs :(
