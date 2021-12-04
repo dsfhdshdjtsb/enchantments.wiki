@@ -1,6 +1,6 @@
 ### Effect
 Gain several buffs under darkness, but burn in the light
-- While under light level 12, gain speed and swiftness 1, as well as regeneration 1 upon hitting an enemy.
+- While under light level 10, gain speed and swiftness 1, as well as regeneration 1 upon hitting an enemy.
 - While above or at light level 10, burn
 
 **Type**: Helmet curse
