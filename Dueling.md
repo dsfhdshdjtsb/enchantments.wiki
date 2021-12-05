@@ -8,4 +8,4 @@ Hitting an enemy will knock away all nearby enemies within 6 blocks.
 **Rarity:** Rare
 
 ### Notes
-Greatly reduces the effectiveness of enemy Inferno and Lifesteal
+Greatly reduces the effectiveness of enemy Inferno and Lifesteal. Effective for pvp but not for pve in most cases
