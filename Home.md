@@ -45,7 +45,6 @@ Brief overview of the enchantments and what they do
 
 
 ### Bow Enchantments
-- enchantments will not work within melee range
 
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
@@ -61,7 +60,6 @@ Brief overview of the enchantments and what they do
  
 
 ### Crossbow Enchantments
-- enchantments will not work within melee range
 
 [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost) - apply freezing effect that damages and slows to enemies
 
