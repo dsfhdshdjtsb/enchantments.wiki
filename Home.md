@@ -36,6 +36,8 @@ Brief overview of the enchantments and what they do
 
 [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker) (boots) - leave a behind a fire trail for a few seconds after taking damage
 
+[Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect) (chest) - randomly deflect projectiles
+
 [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision) (helmet) - see enemies that hit you
 
 [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism) (helmet) - gain buffs under darkness, burn in the light
@@ -48,6 +50,8 @@ Brief overview of the enchantments and what they do
 [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter) - shot enemies are marked for a few seconds, gain speed and jump boost for hitting marked enemies
 
 [Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap) - Send out bolts of lightning that continually bounce to nearby enemies.
+
+[Barrage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Barrage) - After hitting an enemy 3 times, shoot arrows instantly
 
 [Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup) - Hit enemies to launch them upwards
 
