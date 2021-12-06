@@ -17,3 +17,12 @@
 - [Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect)
 - [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision)
 - [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism)
+
+### Bow Enchants
+- [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter)
+- [Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap)
+- [Barrage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Barrage)
+- [Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup)
+- [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley)
+- [Resilience](https://github.com/dsfhdshdjtsb/enchantments/wiki/Resilience)
+ 
