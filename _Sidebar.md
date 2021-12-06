@@ -1,20 +1,20 @@
 ### Sword Enchants
-[Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)
+- [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)
 
-[Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)
+- [Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)
 
-[Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage)
+- [Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage)
 
-[Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
+- [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
 
-[Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
+- [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
 
-[Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
+- [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
 
-[Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
+- [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
 
-[Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling)
+- [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling)
 
-[Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide)
+- [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide)
 
-[Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
+- [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
