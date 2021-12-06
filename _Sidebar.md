@@ -9,3 +9,5 @@
 - [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling)
 - [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide)
 - [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
+
+### Armor Enchants
