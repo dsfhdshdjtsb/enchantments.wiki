@@ -26,3 +26,9 @@
 - [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley)
 - [Resilience](https://github.com/dsfhdshdjtsb/enchantments/wiki/Resilience)
  
+### Crossbow Enchants
+- [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost)
+- [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)
+- [Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook)
+- [Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal)
+- [Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression)
