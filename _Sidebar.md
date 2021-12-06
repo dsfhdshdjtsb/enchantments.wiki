@@ -1,14 +1,14 @@
 ### Sword Enchants
+- [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
+- [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
+- [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
+- [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
+- [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
 - [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)
 - [Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)
 - [Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage)
-- [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
-- [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
-- [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
-- [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
 - [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling)
 - [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide)
-- [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
 
 ### Armor Enchants
 - [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)
@@ -19,11 +19,11 @@
 - [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism)
 
 ### Bow Enchants
-- [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter)
 - [Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap)
+- [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley)
 - [Barrage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Barrage)
 - [Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup)
-- [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley)
+- [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter)
 - [Resilience](https://github.com/dsfhdshdjtsb/enchantments/wiki/Resilience)
  
 ### Crossbow Enchants
