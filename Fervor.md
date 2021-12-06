@@ -10,4 +10,4 @@ Gain stacking attack speed
 **Rarity:** Uncommon
 
 ### Notes
-You have no clue how long this took me to figure out :)
+Hard to adjust click rate in between fervor stacks, but once you've been attacking at max stacks for a while its easier to adjust
