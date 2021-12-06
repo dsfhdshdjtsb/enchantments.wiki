@@ -35,4 +35,8 @@
 
 ### Trident Enchants
 
+(WIP)
+
 ### Shield Enchants
+
+(WIP)
