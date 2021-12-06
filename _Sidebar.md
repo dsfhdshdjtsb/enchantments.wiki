@@ -32,3 +32,7 @@
 - [Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook)
 - [Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal)
 - [Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression)
+
+### Trident Enchants
+
+### Shield Enchants
