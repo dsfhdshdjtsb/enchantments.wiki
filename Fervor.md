@@ -10,4 +10,4 @@ Gain stacking attack speed
 **Rarity:** Uncommon
 
 ### Notes
-Gonna add a bow equivalent soon but coding is hard
+You have no clue how long this took me to figure out :)
