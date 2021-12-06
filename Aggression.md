@@ -11,3 +11,4 @@ Summon two angry wolves around the target
 
 ### Notes
 psychological warfare: force ur enemies to kill dogs :(
+At the same time, I dont think this enchant makes much sense so I am considering deleting it
