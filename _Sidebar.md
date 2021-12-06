@@ -11,3 +11,9 @@
 - [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
 
 ### Armor Enchants
+- [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)
+- [Shielding](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding)
+- [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker)
+- [Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect)
+- [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision)
+- [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism)
