@@ -34,7 +34,7 @@
 - [Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression)
 
 ### Trident Enchants
-
+-[Snap of the Deep](https://github.com/dsfhdshdjtsb/enchantments/wiki/Snap-of)
 (WIP)
 
 ### Shield Enchants
