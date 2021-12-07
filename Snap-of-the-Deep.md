@@ -16,4 +16,4 @@ Summon a line of Evoker fangs after hitting an enemy
 **Incompatible:** Riptide
 
 ### Notes
- WIP
+ WIP(in the GitHub code but not on version 1.9.0)
