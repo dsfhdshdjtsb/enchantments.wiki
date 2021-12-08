@@ -1,6 +1,7 @@
 ### Effect
 Hitting enemies will mark them, shooting marked enemies will grant speed and jump boost
 - effects last for 7.5 seconds * level
+- mark lasts for 5 seconds
 
 **Type:** bow enchantment
 
