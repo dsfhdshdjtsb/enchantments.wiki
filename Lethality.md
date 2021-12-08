@@ -1,8 +1,7 @@
 ### Effect
-Deal bonus damage to enemies with more armor than you
-
-- Bonus damage = ((enemy armor - user armor) / 2) * (level * 0.5)
-
+Deal increased damage to enemies with more armor than you
+- Bonus damage = (enemy armor - your armor) / (6 -  level)
+- Will not deal negative damage
 
 **Type:** Sword enchantment
 
@@ -13,4 +12,4 @@ Deal bonus damage to enemies with more armor than you
 **Incompatible:** Perception
 
 ### Notes
-Early game enchantment meant to give new players a way of fighting better-geared players. Might be over/under tuned. Also Ive changed the math so many times I dont think this forumla is right but im too lazy to fix it so yeah here u go
+Very tricky enchantment to balance, need player feedback to tell if it is over or underpowered. Ideally, gives ungeared but skilled players a chance against geared unskilled players, but otherwise, it isn’t supposed to do much.
