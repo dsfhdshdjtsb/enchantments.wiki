@@ -1,6 +1,7 @@
 ### Effect
 Hitting an enemy will send out bolts of lightning that continually bounce to nearby enemies
 - Deals 1 + level hp magic damage to each target, except for the original target
+- Lightning will bounce to enemies within 4 blocks of the hit enemy
 
 **Type:** Bow enchantment
 
