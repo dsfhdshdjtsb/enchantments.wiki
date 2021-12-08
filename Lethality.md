@@ -1,6 +1,6 @@
 ### Effect
 Deal increased damage to enemies with more armor than you
-- Bonus damage = (enemy armor - your armor) / (6 -  level)
+- Bonus damage = ((enemy armor - your armor) / (6 -  level)) hp
 - Will not deal negative damage
 
 **Type:** Sword enchantment
