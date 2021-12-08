@@ -4,6 +4,7 @@
 - [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
 - [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
 - [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
+- [Lethality](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lethality)
 - [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)
 - [Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)
 - [Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage)
