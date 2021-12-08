@@ -11,4 +11,4 @@ Shoot arrows instantly after gaining 3 stacks
 **Rarity:** Very rare
 
 ### Notes
-sorry idk how to word it just test it in creative a bit
+sorry idk how to word it just test it in creative a bit. Output increases with cps (I can usually get 6 or 7 arrows with a barrage)
