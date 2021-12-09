@@ -17,7 +17,7 @@
 - [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker)
 - [Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect)
 - [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision)
-- [Curse of Vampirism](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Vampirism)
+- [Curse of Darkness](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Darkness)
 
 ### Bow Enchants
 - [Zap](https://github.com/dsfhdshdjtsb/enchantments/wiki/Zap)
