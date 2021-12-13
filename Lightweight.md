@@ -1,7 +1,7 @@
 ### Effect
 Reduce shield equip and disable time
 - shield equip time is lowered by 1 tick for every level (vanilla is 5 ticks)
-- shield disable time is reduced by .5 seconds for every level (vanilla is 5 seconds)
+- shield disable time(from axes) is reduced by .5 seconds for every level (vanilla is 5 seconds)
 
 **Type:** Shield enchantment
 
