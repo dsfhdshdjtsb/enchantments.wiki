@@ -5,6 +5,7 @@ Summon a line of Evoker fangs after hitting an enemy
    - Rain - short line of fangs
    - Thunder - large line of fangs
 - Fangs form a line in the same direction as the line between the user and the target
+- Fangs deal magic damage
 
 
 **Type:** Trident(thrown) enchantment
@@ -14,6 +15,3 @@ Summon a line of Evoker fangs after hitting an enemy
 **Rarity:** Rare Treasure
 
 **Incompatible:** Riptide
-
-### Notes
- WIP(in the GitHub code but not on version 1.9.0)
