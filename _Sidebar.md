@@ -42,3 +42,4 @@
 ### Shield Enchants
 
 - [Steadfast](https://github.com/dsfhdshdjtsb/enchantments/wiki/Steadfast)
+- [Lightweight](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lightweight)
