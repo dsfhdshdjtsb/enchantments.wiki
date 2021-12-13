@@ -41,4 +41,4 @@
 
 ### Shield Enchants
 
-(WIP)
+[Steadfast](https://github.com/dsfhdshdjtsb/enchantments/wiki/Steadfast)
