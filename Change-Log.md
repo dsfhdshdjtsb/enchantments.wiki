@@ -1,5 +1,3 @@
-### Change Log
-
 ## 1.11.0 (upcoming changes)
 - increased lightweight max level to 5 (from 4)
 - changed particle effects for steadfast
