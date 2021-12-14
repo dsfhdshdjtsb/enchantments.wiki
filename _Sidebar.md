@@ -43,3 +43,5 @@
 - [Snap of the Deep](https://github.com/dsfhdshdjtsb/enchantments/wiki/Snap-of-the-deep)
 
 (WIP)
+
+[**Change Log**](https://github.com/dsfhdshdjtsb/enchantments/wiki/Change-Log)
