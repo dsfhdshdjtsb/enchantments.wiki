@@ -4,4 +4,5 @@
 - increased lightweight max level to 5 (from 4)
 - changed particle effects for steadfast
 
-## 1.0.0 - 1.10.1 not recorded
+## 1.0.0 - 1.10.1
+- not recorded
