@@ -9,5 +9,7 @@ Reduce shield equip and disable time
 
 **Rarity:** Uncommon
 
+**Treasure:** True
+
 ### Notes
-Makes shields feel much more responsive. Maybe ill make a mod just to remove equip delay 
+Makes shields feel much more responsive. Maybe ill make a mod just to remove equip delay. Also, treasure until I fix the enchanting table
