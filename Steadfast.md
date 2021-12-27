@@ -8,5 +8,7 @@ Reduce damage from all sides and all sources while blocking
 
 **Rarity:** Rare
 
+**Treasure:** True
+
 ### Notes
-Particle effects for this are a bit wack, ill fix in the next version
+Treasure until Ican fix the enchanting table
