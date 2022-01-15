@@ -1,4 +1,16 @@
-## 1.10.2 - increased lightweight max level to 5 (from 4)
+## 1.11.0
+- Added support for enchantment descriptions (thanks to laceflowermc)
+- Rejuvenate now works with pets and all nearby players(but not the user)
+- Lifeline enchant added
+   - Very rare chest plate enchant, max level 1
+   - Gain absorption when health falls below half
+   - absorption level = amount of nearby mobs(capped at 4)
+   - absorption duration = (amount of nearby mobs + 2) seconds (capped at 6 secs)
+   - 1-minute cooldown
+- Milk no longer removes Lifesteal, Shielding, or Lifeline cooldown effects
+
+## 1.10.2
+- increased lightweight max level to 5 (from 4)
 - changed particle effects for steadfast
 - renamed Inspiration to Inspire
 - renamed Aggression to Bite
