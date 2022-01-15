@@ -13,4 +13,4 @@ Gain random chance to inflict blindness
 
 
 ### Notes
-Squid 
+Thanks to ktreus for the idea
