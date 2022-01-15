@@ -8,6 +8,7 @@
    - absorption duration = (amount of nearby mobs + 2) seconds (capped at 6 secs)
    - 1-minute cooldown
 - Milk no longer removes Lifesteal, Shielding, or Lifeline cooldown effects
+- Suicide will not work on mobs if mob griefing is off
 
 ## 1.10.2
 - increased lightweight max level to 5 (from 4)
