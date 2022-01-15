@@ -4,7 +4,7 @@
 - Lifeline enchant added
    - Very rare chest plate enchant, max level 1
    - Gain absorption when health falls below half
-   - absorption level = amount of nearby mobs(capped at 4)
+   - absorption level = amount of nearby mobs within 8 blocks(capped at 4)
    - absorption duration = (amount of nearby mobs + 2) seconds (capped at 6 secs)
    - 1-minute cooldown
 - Milk no longer removes Lifesteal, Shielding, or Lifeline cooldown effects
