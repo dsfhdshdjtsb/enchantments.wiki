@@ -7,8 +7,13 @@
    - absorption level = amount of nearby mobs within 8 blocks(capped at 4)
    - absorption duration = (amount of nearby mobs + 2) seconds (capped at 6 secs)
    - 1-minute cooldown
+Inking Enchant added
+   - Rare trident enchant, max level 2
+   - gain chance to inflict blinding on the target
+   - chance = level * 10%, + 10% if raining, + 30% if thundering 
 - Milk no longer removes Lifesteal, Shielding, or Lifeline cooldown effects
 - Suicide will not work on mobs if mob griefing is off
+- Snap of the Deep is no longer treasure, but is now very rare
 
 ## 1.10.2
 - increased lightweight max level to 5 (from 4)
