@@ -7,7 +7,7 @@
    - absorption level = amount of nearby mobs within 8 blocks(capped at 4)
    - absorption duration = (amount of nearby mobs + 2) seconds (capped at 6 secs)
    - 1-minute cooldown
-Inking Enchant added
+- Inking Enchant added
    - Rare trident enchant, max level 2
    - gain chance to inflict blinding on the target
    - chance = level * 10%, + 10% if raining, + 30% if thundering 
