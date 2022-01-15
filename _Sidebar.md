@@ -14,6 +14,7 @@
 ### Armor Enchants
 - [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)
 - [Shielding](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding)
+- [Lifeline](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifeline)
 - [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker)
 - [Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect)
 - [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision)
