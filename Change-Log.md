@@ -1,4 +1,4 @@
-## 1.12.0
+## 1.12.0 (WIP)
 - Added particle effects for lifesteal, deflect
 
 ## 1.11.0
