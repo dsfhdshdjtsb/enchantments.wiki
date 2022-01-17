@@ -1,5 +1,5 @@
 ## 1.12.0 (WIP)
-- Added particle effects for lifesteal, deflect
+- Added particle effects for lifesteal, deflect, combo
 
 ## 1.11.0
 - Added support for enchantment descriptions (thanks to laceflowermc)
