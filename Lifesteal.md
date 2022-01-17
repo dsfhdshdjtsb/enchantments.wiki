@@ -1,7 +1,7 @@
 ### Effect
 Steal hp from nearby enemies
 - Affect enemies within (2 + level) blocks of the target
-- Deal 1hp magic damage, heal (number of enemies hit + level) hp
+- Deal 1hp magic damage to all affected enemies, heal yourself by (number of enemies hit + level) hp
 - (15 - level) second cooldown 
 
 **Type:** Sword enchantment
