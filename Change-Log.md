@@ -1,3 +1,6 @@
+## 1.12.0
+- Added particle effects for lifesteal, deflect
+
 ## 1.11.0
 - Added support for enchantment descriptions (thanks to laceflowermc)
 - Rejuvenate now works with pets and all nearby players(but not the user)
