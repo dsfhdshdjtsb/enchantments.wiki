@@ -1,5 +1,5 @@
 ## 1.12.0 (WIP)
-- Added particle effects for lifesteal, deflect, combo, triumph, rampage, inferno, inking, lifeline, shielding, frost
+- Added particle effects for lifesteal, deflect, combo, triumph, rampage, inferno, inking, lifeline, shielding, frost, tranquilize
 
 ## 1.11.0
 - Added support for enchantment descriptions (thanks to laceflowermc)
