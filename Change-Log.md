@@ -1,5 +1,6 @@
 ## 1.12.0 (WIP)
 - Added particle effects for lifesteal, deflect, combo, triumph, rampage, inferno, inking, lifeline, shielding, frost, tranquilize
+- Fixed bugged where a bow's enchants would proc on crossbow hits if used on offhand
 
 ## 1.11.0
 - Added support for enchantment descriptions (thanks to laceflowermc)
