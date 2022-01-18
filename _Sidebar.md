@@ -26,14 +26,14 @@
 - [Barrage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Barrage)
 - [Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup)
 - [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter)
-- [Resilience](https://github.com/dsfhdshdjtsb/enchantments/wiki/Resilience)
+- [Rejuvenate](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rejuvenate)
  
 ### Crossbow Enchants
 - [Frost](https://github.com/dsfhdshdjtsb/enchantments/wiki/Frost)
 - [Tranquilizer](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tranquilizer)
 - [Hook](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hook)
 - [Anitheal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Antiheal)
-- [Aggression](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aggression)
+- [Bite](https://github.com/dsfhdshdjtsb/enchantments/wiki/Bite)
 
 ### Shield Enchants
 
