@@ -3,6 +3,7 @@
 - Bug Fixes 
    - Bow enchants would proc on crossbow hits if used on offhand
    - Lifesteal worked with projectiles if mainhand was swapped
+- Added config file support(disable/enable enchantments)
 
 ## 1.11.0
 - Added support for enchantment descriptions (thanks to laceflowermc)
