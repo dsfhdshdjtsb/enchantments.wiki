@@ -2,7 +2,7 @@
 - [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
 - [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
 - [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
-- [Inspiration](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspiration)
+- [Inspire](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inspire)
 - [Perception](https://github.com/dsfhdshdjtsb/enchantments/wiki/Perception)
 - [Lethality](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lethality)
 - [Inferno](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inferno)
