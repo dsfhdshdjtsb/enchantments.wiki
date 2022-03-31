@@ -1,4 +1,4 @@
-## 1.13.0 - WIP
+## 1.13.0
 - Updated to mc version 1.18.2 (sorry for wait)
 - added Grab Enchantment
    - Very rare Bow enchant, max level 2, incompatible with knockup and punch
