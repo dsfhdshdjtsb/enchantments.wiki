@@ -4,6 +4,7 @@
    - Very rare Bow enchant, max level 2, incompatible with knockup and punch
    - Hitting 2 enemies will launch them towards each other, and also slow both of them
 - knockup works now lol
+- shield enchantments are disabled by default because of enchanting table bugs, sorry
 
 ## 1.12.0
 - Added particle effects for lifesteal, deflect, combo, triumph, rampage, inferno, inking, lifeline, shielding, frost, tranquilize
