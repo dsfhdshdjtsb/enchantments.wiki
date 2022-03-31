@@ -27,6 +27,7 @@
 - [Volley](https://github.com/dsfhdshdjtsb/enchantments/wiki/Volley)
 - [Barrage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Barrage)
 - [Knockup](https://github.com/dsfhdshdjtsb/enchantments/wiki/knockup)
+- [Grab](https://github.com/dsfhdshdjtsb/enchantments/wiki/Grab)
 - [Hunter](https://github.com/dsfhdshdjtsb/enchantments/wiki/Hunter)
 - [Rejuvenate](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rejuvenate)
  
