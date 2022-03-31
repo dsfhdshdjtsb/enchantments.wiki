@@ -11,4 +11,4 @@ Knock the enemies upwards
 **Incompatible:** punch
 
 ### Notes
-Makes follow up shots easier, although with the way hitboxes work I believe you need to aim below where the target is to hit them
+Makes follow up shots easier, although with the way hitboxes work I believe you need to aim below where the target is to hit them(when they are midair)
