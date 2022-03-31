@@ -1,3 +1,5 @@
+[**Change Log**](https://github.com/dsfhdshdjtsb/enchantments/wiki/Change-Log)
+
 ### Sword Enchants
 - [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
 - [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
@@ -43,5 +45,3 @@
 ### Trident Enchants
 - [Snap of the Deep](https://github.com/dsfhdshdjtsb/enchantments/wiki/Snap-of-the-deep)
 - [Inking](https://github.com/dsfhdshdjtsb/enchantments/wiki/Inking)
-
-[**Change Log**](https://github.com/dsfhdshdjtsb/enchantments/wiki/Change-Log)
