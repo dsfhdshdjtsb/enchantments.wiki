@@ -8,7 +8,7 @@ Knock the enemies upwards
 
 **Rarity:** very rare
 
-**Incompatible:** punch
+**Incompatible:** punch, grab
 
 ### Notes
 Makes follow up shots easier, although with the way hitboxes work I believe you need to aim below where the target is to hit them(when they are midair)
