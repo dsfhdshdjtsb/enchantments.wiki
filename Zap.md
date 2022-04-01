@@ -13,4 +13,4 @@ Hitting an enemy will send out bolts of lightning that continually bounce to nea
 **Incompatible:** Volley
 
 ### Notes
-potentially larger AOE than volley, deals no damage to single targets but can potentially hit infinitely many enemies. Probably better than volley in most pvp situations. Kinda painful to code so pls use it ty
+AOE attack that can allow a bow to damage infinitely many enemies(if they are close enough). Magic damage ignores armor, but not protection. Kinda painful to code so pls use it ty
