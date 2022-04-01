@@ -1,5 +1,5 @@
 ### Effect
-Grant buffs to nearby pets
+Grant buffs to nearby pets after hitting an enemy
 - level 1: Regen 1 for 1 second
 - Level 2: Regen 1, Speed 1 for 2 seconds
 - level 3: Regen 1, Speed 1, Resistance 1 for 3 seconds
