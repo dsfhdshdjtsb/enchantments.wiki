@@ -1,3 +1,13 @@
+## 1.14.0 WIP
+- updated to mc 1.19.0
+- Grab works better in y-direction, 
+- Tremor Enchant added
+   - Rare boot enchantment, max level 1
+   - Taking fall damage will cause nearby enemies to take the same amount of damage and become slowed
+   - Damage caps at 10 HP, slowness(ii) caps at 5 seconds
+   - Damage calculated before feather falling reduction
+
+
 ## 1.13.0
 - Updated to mc version 1.18.2 (sorry for wait)
 - added Grab Enchantment
