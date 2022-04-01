@@ -7,6 +7,8 @@
    - Taking fall damage will cause nearby enemies to take the same amount of damage and become slowed
    - Damage caps at 10 HP, slowness(ii) caps at 5 seconds
    - Damage calculated before feather falling reduction
+- Rename suicide to explode
+   - realized it might be insensitive 
 
 
 ## 1.13.0
