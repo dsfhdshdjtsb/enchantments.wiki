@@ -1,6 +1,10 @@
 ## 1.14.0 WIP
 - updated to mc 1.19.0
-- Grab works better in y-direction, 
+- Grab changed
+   - added particle effects
+   - works better in y direction
+   - damage caps at 10, range scales up to 10 blocks away
+   - slowness still capped at 5 seconds
 - Tremor Enchant added
    - Rare boot enchantment, max level 1
    - Taking fall damage will cause nearby enemies to take the same amount of damage and become slowed
