@@ -9,8 +9,7 @@
    - Damage calculated before feather falling reduction
 - combo changed
    - lightning should no longer damage the user, only the target
-- Rename suicide to explode
-   - realized it might be insensitive 
+to do - fix bow damage check to !bow vs xbow
 
 
 ## 1.13.0
