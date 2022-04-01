@@ -13,4 +13,4 @@ Taking damage will randomly grant status effects
 **Incompatible:** Shielding
 
 ### Notes
-Should be weaker in short fights compared to shielding, but stronger as the status effects start stacking up(give your RNG is good, ofc).
+Should be weaker in short fights compared to shielding, but stronger as the status effects start stacking up(given your RNG is good, ofc).
