@@ -9,7 +9,7 @@
    - Damage calculated before feather falling reduction
 - combo changed
    - lightning should no longer damage the user, only the target
-to do - fix bow damage check to !bow vs xbow
+- to do - fix bow damage check to !bow vs xbow
 
 
 ## 1.13.0
