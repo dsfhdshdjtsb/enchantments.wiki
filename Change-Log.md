@@ -5,7 +5,7 @@
 - Tremor Enchant added
    - Rare boot enchantment, max level 1
    - Taking fall damage will cause nearby enemies to take the same amount of damage and become slowed
-   - Damage caps at 10 HP, slowness(ii) caps at 5 seconds
+   - Damage caps at 10 HP, slowness(ii) caps at 5 seconds(scales with damage)
    - Damage calculated before feather falling reduction
 - combo changed
    - lightning should no longer damage the user, only the target
