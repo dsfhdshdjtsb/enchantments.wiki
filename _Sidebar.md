@@ -18,6 +18,7 @@
 - [Shielding](https://github.com/dsfhdshdjtsb/enchantments/wiki/Shielding)
 - [Lifeline](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifeline)
 - [Flame Walker](https://github.com/dsfhdshdjtsb/enchantments/wiki/Flame-Walker)
+- [Tremor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Tremor) - WIP
 - [Deflect](https://github.com/dsfhdshdjtsb/enchantments/wiki/Deflect)
 - [Vision](https://github.com/dsfhdshdjtsb/enchantments/wiki/Vision)
 - [Curse of Darkness](https://github.com/dsfhdshdjtsb/enchantments/wiki/Curse-Of-Darkness)
