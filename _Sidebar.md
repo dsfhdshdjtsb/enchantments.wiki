@@ -1,6 +1,7 @@
 [**Change Log**](https://github.com/dsfhdshdjtsb/enchantments/wiki/Change-Log)
 
 ### Sword Enchants
+- [Aftershock](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aftershock)
 - [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
 - [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
 - [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
@@ -11,7 +12,7 @@
 - [Triumph](https://github.com/dsfhdshdjtsb/enchantments/wiki/Triumph)
 - [Rampage](https://github.com/dsfhdshdjtsb/enchantments/wiki/Rampage)
 - [Dueling](https://github.com/dsfhdshdjtsb/enchantments/wiki/Dueling)
-- [Suicide](https://github.com/dsfhdshdjtsb/enchantments/wiki/Suicide)
+- [Explode](https://github.com/dsfhdshdjtsb/enchantments/wiki/Explode)
 
 ### Armor Enchants
 - [Sorcery](https://github.com/dsfhdshdjtsb/enchantments/wiki/Sorcery)
