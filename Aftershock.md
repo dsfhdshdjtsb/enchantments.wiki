@@ -10,4 +10,4 @@ Deal additional damage after you finish attacking
 **Rarity:** Rare
 
 ### Notes
-Land a 7 hit combo then back off to deal additional damage. Max level aftershock nicely lines up with max level combo (both are 7 hits).
+Land a combo then back off to deal additional damage. Max level aftershock nicely lines up with max level combo (both are 7 hits).
