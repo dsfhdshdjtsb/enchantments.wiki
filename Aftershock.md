@@ -1,7 +1,7 @@
 ### Effect
 Deal additional damage after you finish attacking
 - Each attack will increase the target's aftershock level by 1, capping out at (level) stacks
-- After not being attacked for 4 seconds, the target will be inflicted by (stacks * 2) magic damage
+- After not being attacked for 4 seconds, the target will take (stacks * 2) magic damage
 
 **Type:** Sword enchantment
 
