@@ -9,6 +9,11 @@
    - Damage calculated before feather falling reduction
 - combo changed
    - lightning should no longer damage the user, only the target
+- Aftershock enchant added
+  - rare sword enchant, max level 2
+  - each attack increases afterschock stacks on the enemy by 1
+  - after not attacking enemy for 4 seconds, they will take (stacks * 2) magic damage
+- fervor duration up 
 - Rename suicide to explode
 - to do - fix bow damage check to !bow vs xbow
 
