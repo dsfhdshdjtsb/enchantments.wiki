@@ -1,7 +1,7 @@
 [**Change Log**](https://github.com/dsfhdshdjtsb/enchantments/wiki/Change-Log)
 
 ### Sword Enchants
-- [Aftershock](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aftershock)
+- [Aftershock](https://github.com/dsfhdshdjtsb/enchantments/wiki/Aftershock) - WIP
 - [Fervor](https://github.com/dsfhdshdjtsb/enchantments/wiki/Fervor)
 - [Lifesteal](https://github.com/dsfhdshdjtsb/enchantments/wiki/Lifesteal)
 - [Combo](https://github.com/dsfhdshdjtsb/enchantments/wiki/Combo)
