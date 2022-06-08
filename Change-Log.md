@@ -1,4 +1,5 @@
-## 2.14.0 WIP - changed from 1.x to 2.x to avoid confusion with mc versions
+## 2.14.0
+- changed from 1.x to 2.x to avoid confusion with mc versions
 - updated to mc 1.19.0
 - Grab changed
    - works better in y direction
