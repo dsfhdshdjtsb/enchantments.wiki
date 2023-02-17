@@ -1,3 +1,10 @@
+## 2.14.3
+- updated to mc 1.19.3 (idk where the other patch notes for 2.14.1 and 2.14.2 went tbh)
+- rejuvenate works on players now
+- aftershock delay reduced to 3 seconds from 4
+- bite fixed to properly kill wolves (got messed up in one of the recent patches)
+- volley spread tightened to hit the target more frequently 
+
 ## 2.14.0
 - changed from 1.x to 2.x to avoid confusion with mc versions
 - updated to mc 1.19.0
