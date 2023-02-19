@@ -1,3 +1,24 @@
+## 2.14.5 
+- antiheal duration increase to 8 secs from 4 secs
+    - slightly harder to find
+- Combo now works (unironically has not worked this whole time) without damaging the user
+    - particles only spawn on "good" hits (qol)
+- inking rain chance increase to 50 (from level*10 + 10), thunder to 100 ( from level * 20 + 20)
+    - inking blindness increase to 1 + level sec, from 0.5 + level*0.5 sec
+- Sorcery nerfs - basically made you unkillable in previous versions
+    - can no longer grant absorption
+    - reistance capped at level 1
+- knockup rare (from very rare)
+- lifeline cooldown icon changed
+- lifesteal cooldown icon changed
+- antiheal icon changed (is now the former lifesteal cooldown icon)
+- rampage icon changed
+- added lightning immunity status effect )invisible effect used by combo)
+- rampage PvE buff - status effects now last for 4 + level*2 seconds from 1 + level seconds
+- vision glowing increased to level *1.5 + 1 second from level seconds
+- zap damage increased to level + 2 magic damage from level + 1 damage
+
+
 ## 2.14.3
 - updated to mc 1.19.3 (idk where the other patch notes for 2.14.1 and 2.14.2 went tbh)
 - rejuvenate works on players now
