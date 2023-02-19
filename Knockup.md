@@ -6,7 +6,7 @@ Knock the enemies upwards
 
 **Max Level:** 2
 
-**Rarity:** very rare
+**Rarity:** rare
 
 **Incompatible:** punch, grab
 
