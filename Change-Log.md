@@ -3,6 +3,7 @@
     - slightly harder to find
 - Combo now works (unironically has not worked this whole time) without damaging the user
     - particles only spawn on "good" hits (qol)
+    - now takes 10 - level hits from 12 - level hits to trigger
 - inking rain chance increase to 50 (from level*10 + 10), thunder to 100 ( from level * 20 + 20)
     - inking blindness increase to 1 + level sec, from 0.5 + level*0.5 sec
 - Sorcery nerfs - basically made you unkillable in previous versions
