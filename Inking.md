@@ -1,9 +1,9 @@
 ### Effect
 Gain random chance to inflict blindness
 - (level * 10) % base chance to inflict blindness
-- additional 10% chance if raining
-- additional 30% chance if thundering
-- only works when thrown
+- flat 50% chance if raining
+- flat 100% chance if thundering
+- blindness lasts for 1+ level seconds
 
 **Type:** Trident enchantment
 
