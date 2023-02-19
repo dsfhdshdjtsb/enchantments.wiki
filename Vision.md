@@ -1,6 +1,6 @@
 ### Effect
 After being hit, apply glowing effect to the attacker
-- duration = (level) seconds
+- duration = (level*1.5 + 1) seconds
 
 **Type:** helmet enchantment
 
