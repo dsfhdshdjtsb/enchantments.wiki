@@ -1,8 +1,9 @@
 ### Effect
 Taking damage will randomly grant status effects
-- Can gain resistance, regen, fire resistance, absorption, health boost, jump boost, or speed
-- 1/4 chance for each piece to grant status effect(100% at 4 pieces), status effects can be upgraded if selected again to a cap of 2
-- effects last for ((total level / 4) * 3) seconds
+- Upon getting hit, gain resistance, regen, fire resistance, health boost, speed OR increase the level of increasing resistance (up to level 2)
+   - resistance capped at level 1
+- each level increases chance for random resistance by 6.25% (16 total levels with 4 armor pieces at Sorcery IV = 100% chance)
+- effects last for (average level * 3) seconds
 
 **Type:** Armor(all) enchantment
 
