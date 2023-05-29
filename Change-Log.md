@@ -1,3 +1,10 @@
+## 2.14.6
+- updated to 1.19.4
+- Fixed projectile damage type detection (arrow vs proj, so more accurate)
+- Added shield and sleepy particles back
+- removed shield enchants (kinda)
+- removed print statements (the ones that spammed the logs)
+
 ## 2.14.5 
 - antiheal duration increase to 8 secs from 4 secs
     - slightly harder to find
