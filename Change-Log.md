@@ -1,3 +1,10 @@
+## 2.14.8 (upcoming)
+- nerfed lethality from [armor difference / (6- level)] to cuberoot(level * armor difference)
+ - [graph to visualize](https://www.desmos.com/calculator/qhdaavibdo)
+
+## 2.14.7
+- updated to 1.20
+
 ## 2.14.6
 - updated to 1.19.4
 - Fixed projectile damage type detection (arrow vs proj, so more accurate)
