@@ -1,6 +1,6 @@
 ### Effect
 Deal increased damage to enemies with more armor than you
-- Bonus damage = ((enemy armor - your armor) / (6 -  level)) hp
+- Bonus damage = CubeRoot(level * (enemy armor - user armor))
 - Will not deal negative damage
 
 **Type:** Sword enchantment
