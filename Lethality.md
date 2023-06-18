@@ -12,4 +12,4 @@ Deal increased damage to enemies with more armor than you
 **Incompatible:** Perception
 
 ### Notes
-Very tricky enchantment to balance, need player feedback to tell if it is over or underpowered. Ideally, gives ungeared but skilled players a chance against geared unskilled players, but otherwise, it isn’t supposed to do much.
+Apparently this enchant has been super broken for 2 years, cuberoot damage should be a lot less than the previous linear damage
