@@ -11,5 +11,4 @@ Deal area damage after falling from a height
 
 **Rarity:** Rare
 
-### Notes
-WIP - for next version (not currently in the mod)
+
