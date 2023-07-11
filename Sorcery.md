@@ -1,6 +1,6 @@
 ### Effect
 Taking damage will randomly grant status effects
-- Upon getting hit, gain resistance, regen, fire resistance, health boost, or speed OR increase the level of increasing effect (up to level 2)
+- Upon getting hit, gain resistance, regen, fire resistance, health boost, or speed OR increase the level of existing effect (up to level 2)
    - resistance capped at level 1
 - each level increases chance for random resistance by 6.25% (16 total levels with 4 armor pieces at Sorcery IV = 100% chance)
 - effects last for (average level * 3) seconds
